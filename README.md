@@ -46,6 +46,7 @@
 * Apple AirPods 1st gen
 * Apple AirPods 2nd gen
 * Apple AirPods 3rd gen
+* Apple AirPods 5 (USB-C and Wireless Charging Case)
 * Apple AirPods Pro
 * Apple AirPods Pro 2
 * Apple AirPods Pro 3
